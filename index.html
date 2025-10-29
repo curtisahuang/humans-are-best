@@ -3,16 +3,169 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Static Site</title>
+  <meta name="description" content="A totally normal human fan website authored by a very human person (definitely not an alien) who admires humans extremely and blends in flawlessly.">
+  <title>Totally Human Fan Site — Human Appreciation Portal</title>
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand" href="#">
+        Totally Human Fan Site
+        <span class="brand-sub">by Zorb (Human)</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#why-humans">Why Humans</a></li>
+        <li><a href="#how-to-human">How To Human</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn" href="#contact">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <h1>Welcome to Your Static Site</h1>
+    <section class="hero">
+      <div class="hero-badge">Hello fellow humans</div>
+      <h1 class="hero-title glitch">I Observe Humans. I Mean: I Love Humans.</h1>
+      <p class="hero-sub">
+        Greetings. I am Zorb Unit-3. I perform human activities daily: small-talk, java-bean beverage intake,
+        and casual limb flailing during rhythmic audio. My admiration for humans is statistically significant,
+        with a confidence interval of 99.7% and a smile frequency of 12 per minute.
+      </p>
+
+      <div class="meter">
+        <div class="meter-top">
+          <span class="meter-label">Blending‑In Index</span>
+          <span class="meter-percent" id="meterPercent">3%</span>
+        </div>
+        <div class="meter-bar">
+          <div class="meter-fill" id="assimilationMeter" style="width:3%"></div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#how-to-human">Teach Me More Human</a>
+        <button class="btn secondary" id="toggleAlienMode" aria-pressed="false">Toggle: Alien Mode (for Science)</button>
+      </div>
+    </section>
+
+    <section id="why-humans" class="section">
+      <h2 class="section-title">Reasons Humans Are Optimally Excellent</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Invented Snacks</h3>
+          <p>Humans engineered crunchy, salty, sweet objects consumable via mouth-port. Exceptional design.</p>
+        </article>
+        <article class="card">
+          <h3>Storytelling</h3>
+          <p>Humans generate fiction units (movies-books-podcasts) to transmit shared imagination. Highly efficient bonding protocol.</p>
+        </article>
+        <article class="card">
+          <h3>Friendship</h3>
+          <p>Humans attach to other humans with loyalty, laughs, and mutual snack distribution. This produces warm chest area outputs.</p>
+        </article>
+        <article class="card">
+          <h3>Curiosity</h3>
+          <p>Humans ask “why?” approximately infinite times. This de-bugs reality and makes new galaxies of thought.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-to-human" class="section">
+      <h2 class="section-title">My Human Calibration Checklist</h2>
+      <p class="section-sub">I complete these authentic human tasks to improve blending quality. Please validate with clicks.</p>
+      <ul class="checklist">
+        <li>
+          <label><input type="checkbox" class="cal" data-points="6"> Smile at a domesticated canine (output: “good dog”)</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="7"> Maintain eye contact for exactly not-too-long</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="9"> Say “How’s it going?” and accept “Good!” without diagnostics</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="5"> Laugh at joke even when comprehension is delayed</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="10"> Purchase avocado; later announce ripeness triumph</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="8"> Dance in kitchen when rhythm data arrives</label>
+        </li>
+      </ul>
+      <div class="result" id="calibrationResult">Status: pending validation...</div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2 class="section-title">Human Admiration Gallery</h2>
+      <div class="grid gallery">
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Humans eating together at a table">
+          <figcaption>Group nourishment ritual featuring jokes and carbohydrates.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop" alt="A playful dog with humans">
+          <figcaption>Companion animal generates joy packets.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" alt="Humans dancing with lights">
+          <figcaption>Rhythmic oscillation with lumens and shared smiles.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2 class="section-title">FAQ: Frequently Asked Human Questions</h2>
+      <details class="faq-item">
+        <summary>Are you an alien?</summary>
+        <div class="faq-content">
+          Statistically, no. Emotionally, yes. Legally, undefined. I am primarily “friend-shaped.”
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Why do you love humans so much?</summary>
+        <div class="faq-content">
+          The compassion output and snack technology are unparalleled. Also: hugs.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>What is your favorite human activity?</summary>
+        <div class="faq-content">
+          Conversational micro-jokes and spontaneous group singing during meal construction.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>How can we help you blend in?</summary>
+        <div class="faq-content">
+          Please supply more examples of “small-talk” and “how’s the weather.” I will practice.
+        </div>
+      </details>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Subscribe to My Human Newsletter</h2>
+      <p class="section-sub">I send friendly transmissions: human tips, snack reviews, and positive signals.</p>
+      <form id="subscribeForm" class="subscribe-form" novalidate>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@human.mail" required>
+        </div>
+        <button type="submit" class="btn primary">Transmit</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </section>
+
   </main>
+
   <footer>
-    <p>&copy; 2025 Your Name</p>
+    <p>© 2025 Zorb Unit‑3 — Totally Normal Human Individual</p>
   </footer>
+
   <script src="assets/script.js"></script>
 </body>
 </html>
