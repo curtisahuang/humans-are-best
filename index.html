@@ -3,16 +3,259 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Static Site</title>
+  <meta name="description" content="A totally normal human fan website authored by a very human person (definitely not an alien) who admires humans extremely and blends in flawlessly.">
+  <title>Totally Human Fan Site — Human Appreciation Portal</title>
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <header>
+    <nav class="site-nav">
+      <a class="brand" href="#">
+        Totally Human Fan Site
+        <span class="brand-sub">by Zach Orbson (Human) — Certified not an alien by Aunt‑Like Authority</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#why-humans">Why Humans</a></li>
+        <li><a href="#how-to-human">How To Human</a></li>
+        <li><a href="#proof">Proof</a></li>
+        <li><a href="#field-notes">Field Notes</a></li>
+        <li><a href="#snack-reviews">Snack Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn" href="#contact">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
   <main>
-    <h1>Welcome to Your Static Site</h1>
+    <section class="hero">
+      <div class="hero-badge">Hello fellow humans</div>
+      <h1 class="hero-title glitch">I Observe Humans. I Mean: I Love Humans.</h1>
+      <p class="hero-sub">
+        Greetings. I am Zorb Unit‑3 (you may call me “Zach Orbson”). I perform human activities daily: small-talk,
+        java‑bean beverage intake, and casual limb flailing during rhythmic audio. Since adopting a human label (“Zach”),
+        my blending accuracy increased by approximately 1.8% — marginal, yet promising. For avoidance of doubt: I am human,
+        thoroughly and officially, as evidenced by keys, receipts, and a favorite mug.
+      </p>
+
+      <div class="meter">
+        <div class="meter-top">
+          <span class="meter-label">Blending‑In Index</span>
+          <span class="meter-percent" id="meterPercent">3%</span>
+        </div>
+        <div class="meter-bar">
+          <div class="meter-fill" id="assimilationMeter" style="width:3%"></div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#how-to-human">Teach Me More Human</a>
+        <button class="btn secondary" id="toggleAlienMode" aria-pressed="false">Toggle: Alien Mode (for Science)</button>
+      </div>
+    </section>
+
+    <section id="why-humans" class="section">
+      <h2 class="section-title">Reasons Humans Are Optimally Excellent</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Invented Snacks</h3>
+          <p>Humans engineered crunchy, salty, sweet objects consumable via mouth-port. Exceptional design.</p>
+        </article>
+        <article class="card">
+          <h3>Storytelling</h3>
+          <p>Humans generate fiction units (movies-books-podcasts) to transmit shared imagination. Highly efficient bonding protocol.</p>
+        </article>
+        <article class="card">
+          <h3>Friendship</h3>
+          <p>Humans attach to other humans with loyalty, laughs, and mutual snack distribution. This produces warm chest area outputs.</p>
+        </article>
+        <article class="card">
+          <h3>Curiosity</h3>
+          <p>Humans ask “why?” approximately infinite times. This de-bugs reality and makes new galaxies of thought.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-to-human" class="section">
+      <h2 class="section-title">My Human Calibration Checklist</h2>
+      <p class="section-sub">I complete these authentic human tasks to improve blending quality. Please validate with clicks.</p>
+      <ul class="checklist">
+        <li>
+          <label><input type="checkbox" class="cal" data-points="6"> Smile at a domesticated canine (output: “good dog”)</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="7"> Maintain eye contact for exactly not-too-long</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="9"> Say “How’s it going?” and accept “Good!” without diagnostics</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="5"> Laugh at joke even when comprehension is delayed</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="10"> Purchase avocado; later announce ripeness triumph</label>
+        </li>
+        <li>
+          <label><input type="checkbox" class="cal" data-points="8"> Dance in kitchen when rhythm data arrives</label>
+        </li>
+      </ul>
+      <div class="result" id="calibrationResult">Status: pending validation...</div>
+    </section>
+
+    <section id="proof" class="section">
+      <h2 class="section-title">Proof I Am Human (Definitive, Robust, Certified)</h2>
+      <p class="section-sub">Evidence dossier compiled by Zach Orbson; peer‑reviewed by neighbors and a barista.</p>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Possession of Human Artifacts</h3>
+          <p>Keys with jangly ring, pocket lint, a loyalty card with 3 stamps, and a mysterious single sock.</p>
+        </article>
+        <article class="card">
+          <h3>Recognized Human Behaviors</h3>
+          <p>Stares into refrigerator thinking; says “huh” while scrolling; nods at passing joggers.</p>
+        </article>
+        <article class="card">
+          <h3>Administrative Burdens</h3>
+          <p>Has dentist appointment scheduled and rescheduled. Owns 7 pens, each non‑functional at signing time.</p>
+        </article>
+        <article class="card">
+          <h3>Linguistic Competency</h3>
+          <p>Knows vital phrases: “just checking in,” “no worries,” “my bad,” and “we should catch up soon.”</p>
+        </article>
+        <article class="card">
+          <h3>Community Validation</h3>
+          <p>Cashier says “see you next time.” Neighbor waves with two fingers. Dog accepts head pats without audit.</p>
+        </article>
+        <article class="card">
+          <h3>Snack Fluency</h3>
+          <p>Can differentiate crunchy vs. crispy; has opinions on salsa viscosity; maintains popcorn etiquette.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="field-notes" class="section">
+      <h2 class="section-title">Field Notes: Attempted Human Behaviors</h2>
+      <p class="section-sub">Logged observations by Zach (formerly Zorb Unit‑3) during Earth immersion.</p>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Handshake Protocol v2.1</h3>
+          <p>Duration median: 0.7–1.2 seconds. Pressure: “firm” yet non‑compressive. Optional: a micro‑joke about the weather.</p>
+        </article>
+        <article class="card">
+          <h3>Coffee Meeting Taxonomy</h3>
+          <p>“Let’s grab coffee” can mean: friendship ping, project sync, or subtle networking. The beverage is sometimes symbolic.</p>
+        </article>
+        <article class="card">
+          <h3>Weather Small‑Talk Templates</h3>
+          <p>“Wild out there today.” “Can you believe this?” “I thought it was spring.” Each yields nods and warm noises.</p>
+        </article>
+        <article class="card">
+          <h3>Celebration Ritual</h3>
+          <p>Birthdays deploy songs and fire on sugar discs (cake). Candles extinguished by breath; wish kept secret for optimal results.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="snack-reviews" class="section">
+      <h2 class="section-title">Snack Reviews (Human Technology Assessment)</h2>
+      <p class="section-sub">Ratings by Zach based on flavor vectors, crunch physics, and joy amplitude.</p>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Pretzels</h3>
+          <p>Rating: ★★★★☆ — Elegant salt spirals; crunch acoustics favorable to communal environments.</p>
+        </article>
+        <article class="card">
+          <h3>Ice Cream</h3>
+          <p>Rating: ★★★★★ — Temperature minus and sweetness plus produce maximum grin output. Highly repeatable.</p>
+        </article>
+        <article class="card">
+          <h3>Salsa &amp; Chips</h3>
+          <p>Rating: ★★★★☆ — Fractal tomato geometry with corn substrate. Risk: chip shard trajectory unpredictable.</p>
+        </article>
+        <article class="card">
+          <h3>Avocado Toast</h3>
+          <p>Rating: ★★★☆☆ — Delightful green spread; time‑to‑ripeness variable introduces scheduling anxiety.</p>
+        </article>
+        <article class="card">
+          <h3>Pizza</h3>
+          <p>Rating: ★★★★★ — Circle of friendship sliced into triangles. Universal acceptance across human clusters.</p>
+        </article>
+        <article class="card">
+          <h3>Popcorn</h3>
+          <p>Rating: ★★★★☆ — Kernel expansion physics delightful; micro‑butter distribution requires vigilance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2 class="section-title">Human Admiration Gallery</h2>
+      <div class="grid gallery">
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Humans eating together at a table">
+          <figcaption>Group nourishment ritual featuring jokes and carbohydrates.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop" alt="A playful dog with humans">
+          <figcaption>Companion animal generates joy packets.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200&auto=format&fit=crop" alt="Humans dancing with lights">
+          <figcaption>Rhythmic oscillation with lumens and shared smiles.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2 class="section-title">FAQ: Frequently Asked Human Questions</h2>
+      <details class="faq-item">
+        <summary>Are you an alien?</summary>
+        <div class="faq-content">
+          No. Absolutely no. Statistically, legally, and snack‑wise, I am human. I own a library card, have misplaced keys,
+          and possess a favorite mug of no clear origin. These facts are conclusive and peer‑reviewed by two neighbors.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Why do you love humans so much?</summary>
+        <div class="faq-content">
+          The compassion output and snack technology are unparalleled. Also: hugs. I am familiar with hugs and do them frequently.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>What documents prove you're human?</summary>
+        <div class="faq-content">
+          Utility bill (creased), dentist reminder postcard, grocery receipt with “bananas,” annotated to‑do list reading “laundry”.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>How can we help you blend in?</summary>
+        <div class="faq-content">
+          Please supply more examples of “small-talk” and “how’s the weather.” I will practice using certified human sentences.
+        </div>
+      </details>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Subscribe to My Human Newsletter</h2>
+      <p class="section-sub">I send friendly transmissions: human tips, snack reviews, and positive signals.</p>
+      <form id="subscribeForm" class="subscribe-form" novalidate>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@human.mail" required>
+        </div>
+        <button type="submit" class="btn primary">Transmit</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </section>
+
   </main>
+
   <footer>
-    <p>&copy; 2025 Your Name</p>
+    <p>© 2025 Zach Orbson (formerly Zorb Unit‑3) — Totally Normal Human Individual</p>
   </footer>
+
   <script src="assets/script.js"></script>
 </body>
 </html>
